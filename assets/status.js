@@ -8,7 +8,13 @@
 */
 window.SYNTHICAL_STATUS_HISTORY = {};
 
-window.SYNTHICAL_UPDATES = [];
+window.SYNTHICAL_UPDATES = [
+	{ product: 'robrun-external', time: '2026-12-22T15:20:00Z', text: 'Pushed a small update for Rob Run. Fixed the menu not opening for some people after the last game patch. If it still acts up for you, let us know in Discord.' },
+	{ product: 'synthical-fornite-private-external', time: '2026-12-21T18:05:00Z', text: 'Fortnite got its update today so we went through everything again. All good on our end, just restart the game before you load in.' },
+	{ product: '', title: 'Holiday support hours', time: '2026-12-20T12:00:00Z', text: 'Support might be a bit slower over the next few days. Tickets in Discord will still get answered, just give us a little extra time.' },
+	{ product: 'robrun-external', time: '2026-12-18T20:40:00Z', text: 'Cleaned up ESP so it stops flickering on some setups. Also tweaked the default settings so it feels smoother out of the box.' },
+	{ product: 'synthical-fornite-private-external', time: '2026-12-16T14:10:00Z', text: 'Small fix for the loader hanging on startup. Should launch quicker now. Reinstall the latest loader from your library if you had issues.' }
+];
 
 (function () {
 	'use strict';
