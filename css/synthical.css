@@ -859,6 +859,7 @@ html.cart-open {
   font-weight: 600;
   color: #fff;
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
 .cart-line-name:hover {
@@ -868,6 +869,7 @@ html.cart-open {
 .cart-line-plan {
   font-size: 13px;
   color: var(--muted, #a3a3b0);
+  overflow-wrap: anywhere;
 }
 
 .cart-line-controls {
